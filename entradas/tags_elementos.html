@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>html building blocks</title>
+    <link rel="icon" type="image/svg+xml" href="assets/icon_html.svg"/>
+  </head>
+  <body>
+    <header>
+      <h1>html building blocks</h1>
+      <p>A continuaciòn las piezas que se utilizan para consturir un archivo HTML.</p>
+    </header>
+    <section>
+      <h2>Elementos</h2>
+      <p>Los elementos son las partes fundamentales de un documento HTML, y los <b>tags</b> son las etiquetas que se utilizan para definir en donde comienzan y terminan.</p>
+      <h3>Ejemplos de elementos</h3>
+      <!-- Ctrl K + Ctrl C para agregar un comentario -->
+      <p>Así es como se pone el texto en <b>bold</b>, <i>italic</i> y <em>emphatic</em>.</p>
+      <blockquote cite="https://www.w3schools.com/tags/tag_blockquote.asp">
+        <p>El elemento <code>&lt;blockquote&gt;</code> se utiliza para indicar que el texto es una cita de otra fuente. El contenido de la cita se coloca dentro del elemento <code>&lt;blockquote&gt;</code>.</p>
+      </blockquote>
+      <p>Y así es como se muestra <q>una cita en HTML.</q></p>
+      <p>Las abreviaciones se muestran así: <abbr title="HyperText Markup Language">HTML</abbr>.</p>
+      <p>Esto es un texto <bdo dir="rtl">al revés</bdo></p>
+      <p>Hay listas ordered <code>&lt;ul&gt;</code>, unordered <code>&lt;ol&gt;</code> y description <code>&lt;dl&gt;</code>.</p>
+      <ol>
+        <li>
+          Navegadores
+          <ul>
+            <li>Brave</li>
+            <li>Chrome</li>
+            <li>Mozilla</li>
+          </ul>
+        </li>
+        <li>
+          Sistemas Operativos
+          <ul>
+            <li>Windows</li>
+            <li>Linux</li>
+          </ul>
+        </li>
+      </ol> 
+      <dl>
+        <dt>Tags y elementos</dt>
+        <dd>Son las piezas que componen el website.</dd>
+        <dt>Estructura</dt>
+        <dd>Es el esqueleto que da orden a esas piezas.</dd>
+      </dl>
+      <h4>Imágenes</h4>
+      <p>Los jpg son livianos pero tienen compresión, los png no tienen compresión, son más pesados pero permiten transparencia, los webp no tienen compresión, son livianos y permiten transparencia.</p>
+      <img width="120x120" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/250px-HTML5_logo_and_wordmark.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"/>
+    </section>
+    <hr/>
+    <section>
+      <h2>Atributos</h2>
+      <p>Los atributos son propiedades que se agregan a los elementos para modificar su comportamiento o apariencia. Por ejemplo, el atributo <code>href</code> en un enlace (<code>&lt;a&gt;</code>) especifica la URL a la que se dirige el enlace.</p>
+      Consulta la documentación de <b><a href="https://www.w3schools.com/tags/tag_a.asp">w3schools</a></b> o <b> <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/p">MDN</a></b> para conocer los atributos más utilizados.
+    </section>
+    <hr/>
+    <section>
+      <h2>Paths</h2>
+      <p>Las nuevas páginas (otros archivos en el proyecto) se colocan utilizando el mismo elemento <code>&lt;a&gt;</code> que se utiliza para los enlaces.</p>
+      <h4>¿Y cómo utilizo paths correctamente?</h4>
+      <p>Los paths (rutas) son utilizados para especificar la ubicación de los archivos. Pueden ser absolutos o relativos.</p>
+      <!-- ejemplo de path relativo, es decir que busca en la misma ubicación del archivo en curso-->
+      <ol>
+        <li>Relativos: Buscan en la ubicación del archivo en curso. Ejemplo: <code>&lt;entradas/tags_elementos.html&gt;;</code></li>
+        <li>Absolutos: Buscan en el root. Ejemplo: <code>&lt;/entradas/tags_elementos.html&gt;</code></li>
+      </ol>
+      <p>Para abrir un link en una pestaña nueva debe usarse <code>&lt;target="_blank"&gt;</code>.</p>
+    </section>
+    <hr/>
+  </body>
+</html>
