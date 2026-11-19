@@ -1,0 +1,54 @@
+/*universal selector*/
+* {
+  color: rgb(116, 116, 122);
+}
+
+
+/*id selector*/
+#selectorunico{
+  color:rgb(105, 159, 172)
+}
+
+/*class selector*/
+.subtitles{
+  color: aliceblue;
+  background-color: rgb(58, 58, 58);
+  text-indent: 10px;
+}
+.code{
+  background-color: rgb(22, 23, 22);
+  color: aliceblue;
+  padding: 1px;
+}
+
+/*parent selector*/
+div p{
+  color:rgb(78, 135, 72)
+}
+
+/*child selector*/
+dl dt{
+  color:rgb(156, 79, 66)
+}
+
+/*separar los items dentro de una dl*/
+dl dt{
+  padding-top: 10px
+}
+
+
+/*ejemplos de pseudo classes*/
+.ej-pseudo {
+  background-color: rgb(117, 117, 188);
+  padding: 20px;
+  width: 30vw;
+  text-align: center;
+  color: aliceblue;
+}
+
+.ej-pseudo:hover {
+  background-color: blue;
+}
+.ej-pseudo:active {
+  background-color: rgb(0, 191, 255);
+}
