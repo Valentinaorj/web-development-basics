@@ -19,7 +19,7 @@
         <h2>¿Qué es?</h2>
         <p>Es la práctica que diseña productos y websites que se acomodan a diferentes proporciones  orientaciones de pantalla, para que funcionen correctamente y su usabilidad se mantenga intacta.</p>
 
-        <h2>Media Querys</h2>
+        <h2>Media Queries</h2>
         <p><code>@media{}</code> De esta manera se declara que el CSS solo aplica a unas condiciones específicas de pantalla, como <code>min-width</code>, <code>max-width</code>, <code>min-height</code>, <code>max-height</code>  y <code>orientation</code>.</p>
         <p>Estos son los atributos pertinentes para cada dispositivo, en orientación vertical:</p>
         <ul>
@@ -27,6 +27,10 @@
           <li>Tablets: <code>@media (min-width:481px) and (max-width:1024px) {}</code></li>
           <li>Phones: <code>@media (max-width:480px) {}</code></li>
         </ul>
+
+        <h2>Meta tags</h2>
+        <p>Son imprescindibles para que los media queries sean aplicados correctamente en celulares, se deben incluir en el <code>&lt;head&gt;</code> del html. Se escribe de esta manera:</p>
+        <p><code>&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code></p>
 
       </div>
     </main>    
