@@ -2,12 +2,13 @@
 <html>
   <head>
     <title>Estilos</title>
-    <link rel=stylesheet href=/style.css></link>
+    <link rel=stylesheet href=../style.css></link>
     <link rel="icon" type="image/svg+xml" href="/assets/icon_html.svg"/>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
   </head>
   <body>
     <header>
@@ -16,8 +17,8 @@
     <main>
       <div>
         <p>El CSS o Cascade Styling Sheet es el lenguage que permite modificar los atributos visuales de los elementos del HTML.</p>
-        <h2 class=subtitles >¿En dónde puede agregarse CSS?</h2>
-        <dl style="background-color: blanchedalmond;">
+        <h2>¿En dónde puede agregarse CSS?</h2>
+        <dl>
           <dt>Inline: Solo son aplicados al elemento dentro del cual se escriben.</dt>
           <dd><code>&lt;p style= "font-size: 12px"&gt;&lt;/p&gt;</code></dd>
           <dt>Internal: Se pueden aplicar a varios elementos, pero únicamente en una página. Se escriben en el head, dentro de un elemento <code>style</code>.</dt>
@@ -28,7 +29,7 @@
       </div>
 
       <div>
-        <h2 class="subtitles">Atributos básicos</h2>
+        <h2>Atributos básicos</h2>
         <h3>Tamaños</h3>
         <p>Para dar tamaño a los elementos pueden utilizarse diferentes tipos de unidades, dependiendo del objetivo y uso. Los tipos son los siguientes:</p>
         <ul>
@@ -40,9 +41,9 @@
               <li>etc</li>
             </ul>
           </li>
-          <li>Relativas: Dependen de otros elementos. Deben usarse en la mayoría de casos, para garantizar <b>responsividad, consistencia, accesibilidad y flexibilidad</b>.</li> 
+          <li>Relativas: Dependen de otros elementos. Deben usarse en la mayoría de casos, para garantizar responsividad, consistencia, accesibilidad y flexibilidad.</li> 
             <ul>
-              <li>em: se basa en el tamaño del elemento <code class="code">parent</code></li>
+              <li>em: se basa en el tamaño del elemento <code>parent</code></li>
               <li>rem: se basa en el tamaño del elemento <code>root</code></li>
               <li>% (percentage)</li>
               <li style="width:20%; background-color: #bdcdbf">vw (viewport width)</li>
@@ -63,7 +64,7 @@
         </ul>
       </div>
       <div>
-        <h2 class="subtitles">¿Cómo seleccionar a qué elemento aplicarle un estilo?</h2>
+        <h2>¿Cómo seleccionar a qué elemento aplicarle un estilo?</h2>
         <dl>
           <dt>ID</dt>
           <dd id="selectorunico">Es un selector único, solo debe ser asignado a un elemento.</dd>
@@ -89,10 +90,6 @@
           <dt>class element selector</dt>
           <dd>Seleccionan a todos los elementos de este tipo, con esta clase.</dd>
           <dd><code>element.class{}</code></dd>
-        </dl>
-        <h2>Pseudo Classes</h2>
-        <p>Estos son los atributos que los objetos adquieren cuando el usuario interactúa con ellos. Como por ejemplo:</p>
-        <div class="ej-pseudo">Interactúa con esta caja</div>
         </dl>
         <h2>Pseudo Elements</h2>
         <p class="pseudo-element">Esta es una manera de añadir contenido o modificarlo sin editar el HTML. Como por ejemplo:</p>

@@ -1,0 +1,59 @@
+body{
+  margin: 0px;
+  background-color: beige;
+  font-family: "Share Tech Mono", monospace;
+  font-weight: 400;
+  font-size: 0.9rem;
+  font-style: normal;
+  color: #0b1732
+}
+
+p{
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  text-align: center;
+  margin-top: 50vh;
+}
+.parent {
+  height: 200vh;
+  text-align: center;
+}
+
+div .child{
+  box-sizing: border-box;
+  padding: 10px;
+  max-width: 30%;
+  min-height: 15%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title{
+  background-color: rgb(89, 171, 171);
+}
+
+.static-example{
+  background-color: rgb(142, 172, 72);
+
+}
+.relative-example{
+  background-color: rgb(105, 184, 140);
+  position: relative; top: 10px; left:50px;
+}
+
+.absolute-example{
+  background-color: cadetblue;
+  position: absolute; top: 50vh; left: 80%;
+
+}
+.fixed-example{
+  background-color: rgb(130, 95, 160);
+  position: fixed; top: 80vh; left: 80vw;
+
+}
+.sticky-example{
+  background-color: rgb(160, 95, 140);
+  position: sticky; top: 30vh;
+}

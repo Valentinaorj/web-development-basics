@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Inheritance</title>
+    <link rel=stylesheet href=../style.css></link>
+    <link rel="icon" type="image/svg+xml" href="../assets/icon_html.svg"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <h1>Inheritance y cascading style</h1>
+    </header>
+    <main>
+      <div>
+        <h2>¿Cómo funciona?</h2>
+        <p>Todos los elementos automáticamente heredan los atributos de los <code>parent</code> a menos que se especifique lo contrario. Los  atributos que no se heredan son:</p>
+        <ul>
+          <li><code>Margins</code> y <code>padding</code></li>
+          <li><code>background-color</code> y <code>border</code></li>
+          <li>Browser defaults como el azul de los <code>&lt;a&gt;</code> y el tamaño de los <code>&lt;h1&gt;</code></li>
+        </ul>
+        <h2>¿Qué es el cascading?</h2>
+        <p>Es el sistema mediante el cual CSS decide qué estilos se aplican a cada elemento, cuando varios atributos y selectores le apuntan al mismo elemento. Los factores que influyen, de menor a mayor prioridad, son los siguientes:</p>
+        <ul>
+          <li>Orden: Siempre prima la última regla escrita en el código.</li>
+          <li>Especificidad: Ganan los selectores más específicos, como por ejemplo <code>#ID</code> sobre <code>.class</code>.</li>
+          <li>Importancia: La declaración <code>!important</code> dentro de una regla, esta toma prioridad sobre todas las otras reglas.</li>
+        </ul>
+
+      </div>
+    </main>    
+  </body>
+</html>

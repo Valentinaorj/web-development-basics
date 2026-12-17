@@ -1,22 +1,36 @@
-/*universal selector*/
-* {
-  color: rgb(61, 61, 67);
-  background-color: #F4F1E4;
+/*los estilos en el root están disponibles para todo el proyecto*/
+
+:root{
+  --main-color: rgb(61, 61, 67);
+  --accent-color: #2F4F4F;
+  --bg-color:#020617;
+
 }
+
+/*universal selector*/
 
 body {
     font-family: "Open Sans", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
     font-style: normal;
+    background-color: var(--bg-color);
+    color:white;
   }
 
+code{
+  color:#ee5034;
+  background-color: #1E293B;
+  padding:2px 2px;
+  border-radius: 1px;
+}
+
 h1 {
-  font-family: "Noto Sans", sans-serif;
-  font-weight: 700;
+
+  font-family: "Press Start 2P", system-ui;
+  font-weight: 400;
   font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
+  font-size:1.5rem;
 }
 
 h2 {
@@ -32,20 +46,37 @@ h3 {
   color: #31519C
 }
 
-p, ul{
+p, ul, dl{
   font-size:0.9rem;
 }
 
-h1,h2,h3,h4,h5,h6 {color: #31519C;}
+h2,h3,h4,h5,h6 {color: #31519C;}
 
-h1 {color: #39445F;}
+li::marker {
+  color: #31519C;
+}
 
 
 /*a links*/
-a{color: #31539E}
+a{color: #94A3B8}
 a:hover{color: #507ddf}
 a:visited{color: #71276f}
 
+
+.material-symbols {
+  font-family: 'Material Symbols Outlined';
+  font-weight: 700;
+  font-style: normal;
+  font-size: 32px;  /* Preferred icon size */
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  color: #39445F;
+}
 
 /*-------------------------EJEMPLOS DE LA PAG /ENTRADAS/ESTILOS.HTML-------------------------*/
 
@@ -66,15 +97,10 @@ a:visited{color: #71276f}
   padding: 1px;
 }
 
-/*parent selector*/
+/*parent selector
 div p{
   color:rgb(36, 50, 34)
-}
-
-/*child selector*/
-dl dt{
-  color:rgb(156, 79, 66)
-}
+}*/
 
 /*separar los items dentro de una dl*/
 dl dt{
@@ -111,4 +137,98 @@ p.pseudo-element::first-letter{
 /*ejemplos de pseudo atributes*/
 input[placeholder] {
   border: 2pt solid rgb(210, 114, 114);
+}
+
+.ej-hover{
+  width: 15vw;
+  padding:15px;
+  border-radius: 10px;
+  background-color: lightsalmon;
+  text-align: center;
+  transition: background-color, width, padding;
+  transition-duration: 0.5s;
+  transition-timing-function: ease;
+}
+
+.ej-hover:hover{
+  background-color: salmon;
+  width: 14vw;
+  padding: 14px;
+}
+
+
+/*ejemplos en pag: box element*/
+
+.box-sizing-example{
+  background-color: #1E293B;
+  text-align: center;
+  width:200px;
+  height:100px;
+  padding:10px;
+  border:10px solid #002451;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+.box-sizing-example-2{
+  background-color: #0F172A;
+  text-align: center;
+  width:200px;
+  height:100px;
+  padding:10px;
+  border:10px solid #002451;
+}
+
+.float-example{
+  background-color: #0F172A;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  width:200px;
+  height:100px;
+  padding:10px;
+  float: right;
+
+}
+
+.clearfix{
+  background-color:  #1E293B;
+  padding:10px;
+}
+
+/*para que los parents de los floats no piensen que no hay nada adentro*/
+.clearfix::after {
+  content:"";
+  display: block;
+  clear:both;
+}
+
+
+/*z-index examples*/
+
+.z-index{
+  padding: 10px;
+  width:200px;
+  height:40px;
+  text-align: center;
+}
+
+.z-index.exampleA{
+position: relative; top:10px; left: 10px;
+background-color: #deb898;
+z-index: 3;
+}
+
+.z-index.exampleB{
+position: relative; top:-6px; left: 75px;
+background-color: #bd804f;
+z-index: 2;
+}
+.z-index.exampleC{
+position: relative; top:-18px; left: 150px;
+background-color: #e09455;
+z-index: 1;
+}
+
+li{
+  margin-top: 5px;
 }

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Layout</title>
+    <link rel=stylesheet href=../style.css></link>
+    <link rel="icon" type="image/svg+xml" href="../assets/icon_html.svg"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <h1>Box element y layout básico</h1>
+    </header>
+    <main>
+      <div>
+        <h2>Tipos de elementos</h2>
+        <p>Los elementos <code>block</code> siempre toman el 100% del ancho de la pantalla, mientras que los <code>inline</code> "abrazan" su contenido. Sin embargo, con la propiedad <code>display:</code> podemos cambiar ese comportamiento por default, según la necesidad.</p>
+        <h2>Box sizing</h2>
+        <p>El navegador usualmente toma el <code>width</code>, <code>padding</code> y <code>border</code> y los suma, por lo que el tamaño final no corresponde realmente al ancho configurado incialmente. Para evitar esto puede usarse <code>box-sizing: border-box</code>.</p>
+          <div class="box-sizing-example"> <p>Este es un ejemplo con box-sizing.</p></div>
+          <div class="box-sizing-example-2"> <p>Este es un ejemplo sin box-sizing.</p></div>
+        <h2>Minimum and maximum width and height</h2>
+        <p>Mínimo: Si el contenido no ocupa "x" valor de ancho, el contenedor igual ocupará ese espacio como mínimo.</p>
+        <p>Máximo: Así el contenido ocupe más de "x", el contenedor ocupará hasta ese valor definido y ajustará el contenido.</p>
+        <h2>Floats</h2>
+        <p>Me permite alinear los elementos en una posición distinta de <code>top left</code>. </br>Cuanto se ponen a flotar, se sacan de su <code>parent</code>, y este actuará como si no tuviera ningún contenido, por esto hay que corregir con un pseudo element <code>clearfix::after</code>. Este método ya no es tan utilizado, pues se ha reemplazado por flexbox.</p>
+        <div class="clearfix">
+          <div class="float-example">Este elemento está flotando.</div>
+        </div>
+        <h2>Posiciones</h2>
+        <p>Para ver el comportamiento de las diferentes posiciones haz clic <a target="_blank" href="css-3-1-position-examples.html">aquí</a>.</p>
+        <ul>
+          <li><code>static</code>: Es el comportamiento por default.</li>
+          <li><code>relative</code>: Se mueve con respecto a su posición normal, siguiendo el comportamiento por default de los elementos dentro del parent. Se configura modificando los valores de top y left.</li>
+          <li><code>absolute</code>: También se configura modificando los valores de top y left, pero no depende de nada más.</li>
+          <li><code>fixed</code>: Se pega en su posición, aunque se haga scroll.</li>
+          <li><code>sticky</code>: Se configura su posición en vertical. Una vez se haga scroll el elemento se moverá hasta alcanzar la posición definida y se pega ahí.</li>
+        </ul>
+        <h2>Z-index</h2>
+        <p>Esta propiedad sirve para ordenar los elementos en "capas", decidiendo cuáles elementos se muestran delante y cuáles detrás.</p>
+        <div class="clearfix">
+          <div class="z-index exampleA"><code>z-index:3</code></div>
+          <div class="z-index exampleB"><code>z-index:2</code></div>
+          <div class="z-index exampleC"><code>z-index:1</code></div>
+        </div>
+      </div>
+    </main>    
+  </body>
+</html>
+
